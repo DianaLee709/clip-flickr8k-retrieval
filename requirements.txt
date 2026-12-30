@@ -1,0 +1,10 @@
+numpy==2.2.6
+Pillow==11.3.0
+pyarrow==21.0.0
+torch==2.8.0
+torchvision==0.23.0
+ftfy==6.3.1
+regex
+tqdm
+packaging
+clip @ https://codeload.github.com/openai/CLIP/zip/a1d071733d7111c9c014f024669f959182114e33

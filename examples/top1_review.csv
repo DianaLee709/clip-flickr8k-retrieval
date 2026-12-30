@@ -1,0 +1,9 @@
+query_id,category,query,vit_row,vit_judgment,vit_reason,rn50_row,rn50_judgment,rn50_reason
+Q01,object,a bicycle,438,完整匹配,空中的特技动作中清楚可见自行车,934,完整匹配,画面中有一名骑自行车的人
+Q02,object,a horse,386,不匹配,草地上是两条穿衣服的狗且未见马,325,不匹配,草地上的白色动物是狗且未见马
+Q03,attribute,a person wearing a red shirt,211,部分匹配,人物穿黑衣且红色主要来自背景砖墙,363,完整匹配,合照左边的人穿红色上衣
+Q04,attribute,a person wearing a blue shirt,468,完整匹配,人物穿浅蓝色衬衫,290,部分匹配,人物穿深色偏绿上衣且明显的蓝色主要出现在裤子
+Q05,action,a person jumping into water,592,部分匹配,人在水面附近由吊带牵引且画面看不出自主起跳,835,完整匹配,穿救生衣的人从跳板跃向湖面
+Q06,action,a person swimming in water,322,部分匹配,有人在水中甩头发但没有明显游泳姿态,407,完整匹配,人物横身浮在水里且配对描述多条标注为游泳
+Q07,relation,a person riding a horse,486,部分匹配,画面有人和马但人物正在被甩离马背,486,部分匹配,画面有人和马但人物正在被甩离马背
+Q08,relation,a person walking beside a horse,175,完整匹配,人物在马旁并牵马前行,175,完整匹配,人物在马旁并牵马前行
